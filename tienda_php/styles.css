@@ -1,0 +1,59 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f7f7f7;
+    padding: 20px;
+}
+
+h1, h2 {
+    text-align: center;
+}
+
+.contenedor {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    width: 200px;
+    text-align: center;
+    box-shadow: 0 0 5px #ccc;
+}
+
+.btn {
+    display: inline-block;
+    padding: 8px 15px;
+    background: #2196F3;
+    color: white;
+    border-radius: 5px;
+    text-decoration: none;
+}
+
+.btn-del {
+    padding: 5px 10px;
+    background: red;
+    color: white;
+    border-radius: 5px;
+    text-decoration: none;
+}
+
+.form {
+    width: 300px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+input {
+    padding: 10px;
+}
+
+.ok {
+    text-align: center;
+    color: green;
+}
